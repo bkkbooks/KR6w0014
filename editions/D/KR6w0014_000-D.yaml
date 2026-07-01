@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6w0014/d/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若心經註解
+  edition:
+    short: d
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D14/D14n8842.xml
+    old_id: D14n8842
+hash: sha256:09be91d42812427ae7cd44b51b9360db542ee7d14003a6a85fa0f284cbb0fd24

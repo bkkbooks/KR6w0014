@@ -1,0 +1,458 @@
+canonical_identifier: bkk:krp/KR6w0014/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0014/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若心經註解
+  identifiers:
+    krp: KR6w0014
+    cbeta: D14n8842
+    cbeta_old_id: D14n8842
+    authorityid: CA0008013
+    json_key: D8842
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D14/D14n8842.xml
+    old_id: D14n8842
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0014_000-D.yaml, hash: 'sha256:09be91d42812427ae7cd44b51b9360db542ee7d14003a6a85fa0f284cbb0fd24'}
+  - {seq: 1, filename: KR6w0014_001-D.yaml, hash: 'sha256:9b0736ebc66159bb48791a4fb6cb52673993c4c3e28043ff687f2cde74fbd81e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0014_000-D.markers.yaml, hash: 'sha256:21459c839032079518af7971557d51ed9e28e642bb4bcffafda1b2182016ffd2'}
+  - {seq: 1, role: markers, filename: assets/KR6w0014_001-D.markers.yaml, hash: 'sha256:15c7479a4ad393145cf69ff444f4243c3e99a333e33026f5434f4793599cea23'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 4734
+  label: 般若心經注解
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 注解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-2
+    span:
+    - body
+    - 5
+    - 5
+  label: 科此經為二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-3
+    span:
+    - body
+    - 5
+    - 5
+  label: 初題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-4
+    span:
+    - body
+    - 340
+    - 340
+  label: 次本文二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-5
+    span:
+    - body
+    - 340
+    - 340
+  label: 初經家㨿行標起又四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-6
+    span:
+    - body
+    - 340
+    - 340
+  label: 初能觀人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-7
+    span:
+    - body
+    - 544
+    - 544
+  label: 次所脩觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-8
+    span:
+    - body
+    - 759
+    - 759
+  label: 三所觀境
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-9
+    span:
+    - body
+    - 1284
+    - 1284
+  label: 四所破障
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-10
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 次菩薩利他正󵘸二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-11
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 初顯󵘸般若二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-12
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 初約五蘊畧明二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-13
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 初約色廣明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-14
+    span:
+    - body
+    - 1880
+    - 1880
+  label: 次例餘四蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-15
+    span:
+    - body
+    - 1892
+    - 1892
+  label: 次歷諸法廣示四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-16
+    span:
+    - body
+    - 1892
+    - 1892
+  label: 初顯法體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-17
+    span:
+    - body
+    - 2002
+    - 2002
+  label: 次明所離四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-18
+    span:
+    - body
+    - 2002
+    - 2002
+  label: 初明空無三科自三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-19
+    span:
+    - body
+    - 2002
+    - 2002
+  label: 初明空無五蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-20
+    span:
+    - body
+    - 2030
+    - 2030
+  label: 次明空無十二處
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-21
+    span:
+    - body
+    - 2121
+    - 2121
+  label: 三明空無十八界
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-22
+    span:
+    - body
+    - 2275
+    - 2275
+  label: 次明空無因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-23
+    span:
+    - body
+    - 2806
+    - 2806
+  label: 三明空無四諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-24
+    span:
+    - body
+    - 3014
+    - 3014
+  label: 四明空無境智
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-25
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 三明辨所得二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-26
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 初牒前起後
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-27
+    span:
+    - body
+    - 3537
+    - 3537
+  label: 次正明所得二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-28
+    span:
+    - body
+    - 3537
+    - 3537
+  label: 初明分真斷果二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-29
+    span:
+    - body
+    - 3537
+    - 3537
+  label: 初舉人依法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-30
+    span:
+    - body
+    - 3588
+    - 3588
+  label: 次斷障得果二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-31
+    span:
+    - body
+    - 3588
+    - 3588
+  label: 初斷障
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-32
+    span:
+    - body
+    - 3660
+    - 3660
+  label: 次得果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-33
+    span:
+    - body
+    - 3814
+    - 3814
+  label: 次明究竟智果二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-34
+    span:
+    - body
+    - 3814
+    - 3814
+  label: 初舉人依法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-35
+    span:
+    - body
+    - 3838
+    - 3838
+  label: 次正明得果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-36
+    span:
+    - body
+    - 3906
+    - 3906
+  label: 四明歎勝能結前生後二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-37
+    span:
+    - body
+    - 3906
+    - 3906
+  label: 初別歎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-38
+    span:
+    - body
+    - 4108
+    - 4108
+  label: 次揔歎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-39
+    span:
+    - body
+    - 4133
+    - 4133
+  label: 次密󵘸般若二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-40
+    span:
+    - body
+    - 4133
+    - 4133
+  label: 初標章
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-41
+    span:
+    - body
+    - 4146
+    - 4146
+  label: 次正咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0014_D_001-mulu-42
+    span:
+    - body
+    - 4640
+    - 4640
+  label: 跋
+  type: mulu
+  level: 1
+hash: sha256:204e17562f3c34a78d82bd9980f9be5f97e51f3b757b940b04a14ea649548169
